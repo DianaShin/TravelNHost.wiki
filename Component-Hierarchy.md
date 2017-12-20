@@ -3,5 +3,5 @@
 
 # HomeContainer
    * Home
-       * HomeIndex
-           * HomeIndexItem
+       * HomeIndex(i.e., index of destinations)
+           * HomeIndexItem(destination items)
