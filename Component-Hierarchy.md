@@ -17,6 +17,7 @@
    * HostIndex
    * HostIndexItem
    * Map 
+   * Photo Gallery
 
 ## HostDetailContainer
   * HostProfile
