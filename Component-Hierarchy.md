@@ -1,7 +1,10 @@
 # Component Hierarchy
 
+## SessionFormContainer
+  * SessionForm
 
-# HomeContainer
+
+## HomeContainer
    * Home
        * HomeIndex(i.e., index of destinations)
            * HomeIndexItem(destination items)
