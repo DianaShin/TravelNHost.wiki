@@ -3,6 +3,10 @@
 ## SessionFormContainer
   * SessionForm
 
+## HeaderContainer
+  * Header
+      * SearchBar
+      * Logout Button
 
 ## HomeContainer
    * Home
