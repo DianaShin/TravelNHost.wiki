@@ -45,8 +45,8 @@
       id: 1,
       name: "Nilufer",
       imageUrl: "nilufer.jpeg",
-      description: "Hi, I'm Nilufer. I love meeting new people and showing them around Istanbul.",
-      destinationId: 1,
+      bio: "Hi, I'm Nilufer. I love meeting new people and showing them around Istanbul.",
+      bioId: 1,
       requestForm: {
         beginDate: "03-15-2018",
         endDate: "03-17-2018",
