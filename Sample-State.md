@@ -62,7 +62,13 @@
           guestImageUrl: "eddie.png",
           hostId: 1,
           body: "Nilufer should me all around the city... "
-          rating: 5
+          rating: 5,
+          photos: [
+             {
+              id: 5
+              url: "example.com/xyz"
+             }
+           ]
         }
       }
     }
