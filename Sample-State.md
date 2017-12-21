@@ -58,8 +58,8 @@
       reviews: {
         1: {
           guestId: 4,
-          guestName: "Hal",
-          guestImageUrl: "hal.png",
+          guestName: "Eddie",
+          guestImageUrl: "eddie.png",
           hostId: 1,
           body: "Nilufer should me all around the city... "
           rating: 5
