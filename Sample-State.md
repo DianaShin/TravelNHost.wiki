@@ -40,6 +40,7 @@
       }
     },
     users: {
+    1: {
       id: 1,
       name: "Nilufer",
       imageUrl: "nilufer.jpeg",
@@ -47,13 +48,16 @@
       bioId: 1,
       isHost: true,
       hostRating: 4  
+     }
     }
     hostings: {
+    1: {
       hostId: 1,
       guestId: 4, 
       startDate: "03-15-2018"
       endDate: "03-17-2018"
-      },
+      }
+    }
    reviews: {
       1: {
         guestId: 4,
