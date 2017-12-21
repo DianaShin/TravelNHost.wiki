@@ -41,24 +41,31 @@
         image_url: "example.com/xyz",
       }
     },
-    reviews: [
-      {
-        host_id: 1,
-        hostname: "Nilufer",
-        user: {
-          username: "iloveistanbul",
-          id: 7
-        },
-        review_text: "Nilufer should me all around the old city... ",
-        rating: 5,
-        photos: [
-          {
-            id: 3
-            url: "example.com/abc"
-          }
-        ]
+    hostDetail: {
+      id: 1,
+      name: "Nilufer",
+      imageUrl: "nilufer.jpeg",
+      description: "Hi, I'm Nilufer. I love meeting new people and showing them around Istanbul.",
+      destinationId: 1,
+      requestForm: {
+        beginDate: "03-15-2018",
+        endDate: "03-17-2018",
+        numTravelers: 2,
+        hostId: 1,
+        guestId: 7,
+        errors: []
+      },
+      reviews: {
+        1: {
+          guestId: 4,
+          guestName: "Hal",
+          guestImageUrl: "hal.png",
+          hostId: 1,
+          body: "Nilufer should me all around the city... "
+          rating: 5
+        }
       }
-    ],
+    }
     errors: [],
 }
 ```
