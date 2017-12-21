@@ -61,7 +61,7 @@
         guestName: "Eddie",
         guestImageUrl: "eddie.png",
         hostId: 1,
-        body: "Nilufer should me all around the city... "
+        body: "Nilufer showed me all around the city... "
          rating: 5,
          photos: [
             {
