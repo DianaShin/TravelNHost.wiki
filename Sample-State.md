@@ -6,7 +6,8 @@
      currentUser: {
        id: 1,
        username: "ayoung0131", 
-       upcomingVisits: hostingsId
+       upcomingVisits: hostingsId, 
+       upcomingGuests: guestId
      },
    },
   errors: [],
