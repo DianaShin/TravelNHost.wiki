@@ -44,12 +44,12 @@
     reviews: [
       {
         host_id: 1,
-        hostname: "Tartine",
+        hostname: "Nilufer",
         user: {
-          username: "lord_of_the_fries",
-          id: 6
+          username: "iloveistanbul",
+          id: 7
         },
-        review_text: "Mario should me all around the old city... ",
+        review_text: "Nilufer should me all around the old city... ",
         rating: 5,
         photos: [
           {
