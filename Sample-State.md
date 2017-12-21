@@ -40,7 +40,7 @@
         image_url: "example.com/xyz",
       }
     },
-    users: {
+   users: {
     1: {
       id: 1,
       name: "Nilufer",
@@ -51,7 +51,7 @@
       hostRating: 4  
      }
     }
-    hostings: {
+   hostings: {
     1: {
       hostId: 1,
       guestId(userID): 4, 
