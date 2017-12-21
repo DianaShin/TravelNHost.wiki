@@ -6,7 +6,6 @@
       id: 1,
       username: "ayoung0131"
     },
-    errors: []
   },
   destinations: {
     1: {
