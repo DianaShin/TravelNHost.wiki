@@ -38,7 +38,7 @@
         long 18.0944,
         host_ids: [8, 9, 10]
         image_url: "example.com/xyz",
-      }
+      },
     },
    users: {
     1: {
@@ -49,8 +49,8 @@
       bioId: 1,
       isHost: true,
       hostRating: 4  
-     }
-    }
+     },
+    },
    hostings: {
     1: {
       hostId: 1,
