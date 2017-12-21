@@ -39,20 +39,20 @@
         image_url: "example.com/xyz",
       }
     },
-    user: {
+    users: {
       id: 1,
       name: "Nilufer",
       imageUrl: "nilufer.jpeg",
       bio: "Hi, I'm Nilufer. I love meeting new people and showing them around Istanbul.",
       bioId: 1,
-      isHost: true,  
+      isHost: true,
+      hostRating: 4  
     }
-    hostDetail: {
-      id: 1,
-      name: "Nilufer",
-      imageUrl: "nilufer.jpeg",
-      bio: "Hi, I'm Nilufer. I love meeting new people and showing them around Istanbul.",
-      bioId: 1
+    hostings: {
+      hostId: 1,
+      guestId: 4, 
+      startDate: "03-15-2018"
+      endDate: "03-17-2018"
       },
    reviews: {
       1: {
