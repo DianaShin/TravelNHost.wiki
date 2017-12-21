@@ -55,7 +55,7 @@
     1: {
       hostId: 1,
       guestId(userID): 4, 
-      startDate: "03-15-2018"
+      startDate: "03-15-2018",
       endDate: "03-17-2018"
       }
     }
