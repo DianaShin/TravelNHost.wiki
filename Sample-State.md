@@ -5,7 +5,8 @@
   session: {
      currentUser: {
        id: 1,
-       username: "ayoung0131"
+       username: "ayoung0131", 
+       upcomingVisits: hostingsId
      },
    },
   errors: [],
