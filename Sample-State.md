@@ -1,6 +1,6 @@
 # Sample State
 
-{
+```{
   session: {
     currentUser: {
       id: 1,
@@ -70,3 +70,4 @@
     }
   ]
 }
+```
