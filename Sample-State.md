@@ -55,20 +55,20 @@
         guestId: 7,
         errors: []
       },
-      reviews: {
-        1: {
-          guestId: 4,
-          guestName: "Eddie",
-          guestImageUrl: "eddie.png",
-          hostId: 1,
-          body: "Nilufer should me all around the city... "
-          rating: 5,
-          photos: [
-             {
-              id: 5
-              url: "example.com/xyz"
-             }
-           ]
+   reviews: {
+      1: {
+        guestId: 4,
+        guestName: "Eddie",
+        guestImageUrl: "eddie.png",
+        hostId: 1,
+        body: "Nilufer should me all around the city... "
+         rating: 5,
+         photos: [
+            {
+             id: 5
+             url: "example.com/xyz"
+            }
+          ]
         }
       }
     }
