@@ -2,13 +2,14 @@
 
 ```
 {
+  session: {
+     currentUser: {
+       id: 1,
+       username: "ayoung0131"
+     },
+   },
+  errors: [],
   entities: {
-    session: {
-      currentUser: {
-        id: 1,
-        username: "ayoung0131"
-      },
-    },
     destinations: {
       1: {
         id: 1,
@@ -62,7 +63,6 @@
         }
       }
     }
-    errors: [],
 }
 ```
 
