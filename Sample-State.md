@@ -46,7 +46,6 @@
       bio: "Hi, I'm Nilufer. I love meeting new people and showing them around Istanbul.",
       bioId: 1,
       isHost: true,  
-      guests: 
     }
     hostDetail: {
       id: 1,
