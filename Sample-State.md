@@ -21,24 +21,6 @@
         host_ids: [1, 2, 3],
         image_url: "example.com/abc",
       },
-      2: {
-        id: 2,
-        name: Fez,
-        country: Morocco,
-        lat: 37.7879217,
-        long: -122.4409499,
-        host_ids: [4, 5, 6, 7]
-        image_url: "example.com/xyz",
-      }
-      3: {
-        id: 3,
-        name: Dubrovnik,
-        country: Croatia,
-        lat: 42.6507,
-        long 18.0944,
-        host_ids: [8, 9, 10]
-        image_url: "example.com/xyz",
-      },
     },
    users: {
     1: {
