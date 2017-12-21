@@ -39,6 +39,15 @@
         image_url: "example.com/xyz",
       }
     },
+    user: {
+      id: 1,
+      name: "Nilufer",
+      imageUrl: "nilufer.jpeg",
+      bio: "Hi, I'm Nilufer. I love meeting new people and showing them around Istanbul.",
+      bioId: 1,
+      isHost: true,  
+      guests: 
+    }
     hostDetail: {
       id: 1,
       name: "Nilufer",
