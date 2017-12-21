@@ -59,15 +59,10 @@
     }
   ],
   errors: [],
-  tags: [
-    {
-      "id": 10,
-      "name": "Coffee & Tea"
-    },
-    {
-      "id": 12,
-      "name": "Cocktail Bars"
-    }
-  ]
+  session: {
+    id: 1,
+    username: "ayoung0131",
+    img_url: "example.com/efg"
+  }
 }
 ```
