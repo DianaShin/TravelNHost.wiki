@@ -16,8 +16,7 @@
         country: Turkey,
         lat: 41.0082, 
         long 28.9784,
-        hosts: ["Aydin", "Merve", "Mustafa", "Nilufer"],
-        visitors: ["Alice", "Bob", "Christina"],
+        host_ids: [1, 2, 3],
         image_url: "example.com/abc",
       },
       2: {
@@ -25,9 +24,8 @@
         name: Fez,
         country: Morocco,
         lat: 37.7879217,
-        long -122.4409499,
-        hosts: ["Mohammad", "Khadija", "Ahmad", "Basma"],
-        visitors: ["Monica", "Chandler", "Joey"],
+        long: -122.4409499,
+        host_ids: [4, 5, 6, 7]
         image_url: "example.com/xyz",
       }
       3: {
@@ -36,8 +34,7 @@
         country: Croatia,
         lat: 42.6507,
         long 18.0944,
-        hosts: ["Milan", "Dario", "Luka"],
-        visitors: ["Rachel", "Ross", "Phoebe"]
+        host_ids: [8, 9, 10]
         image_url: "example.com/xyz",
       }
     },
@@ -46,14 +43,7 @@
       name: "Nilufer",
       imageUrl: "nilufer.jpeg",
       bio: "Hi, I'm Nilufer. I love meeting new people and showing them around Istanbul.",
-      bioId: 1,
-      requestForm: {
-        beginDate: "03-15-2018",
-        endDate: "03-17-2018",
-        numTravelers: 2,
-        hostId: 1,
-        guestId: 7,
-        errors: []
+      bioId: 1
       },
    reviews: {
       1: {
@@ -75,3 +65,12 @@
     errors: [],
 }
 ```
+
+
+requestForm: {
+        beginDate: "03-15-2018",
+        endDate: "03-17-2018",
+        numTravelers: 2,
+        hostId: 1,
+        guestId: 7,
+        errors: []
