@@ -8,3 +8,9 @@
 |"/host/:userId"                     |  HostDetailContainer       |
 |"/profile/:userId"                  |  ProfileContainer          |
 
+#API Endpoints
+
+## HTML API 
+
+### Root 
+* GET / - loads React web app 
