@@ -15,6 +15,8 @@
 ### Root 
 * `GET /` - loads React web app 
 
+## JSON API
+
 ### Session
 * `POST /api/session`
 * `DELETE /api/session`
