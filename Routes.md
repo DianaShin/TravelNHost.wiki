@@ -28,7 +28,9 @@
 ### Hosts 
 * `GET /api/hosts`
 * `GET /api/hosts/:user_id`
-
+* `POST /api/hosts/`
+* `PATCH /api/hosts/:user_id`
+* `DELETE /api/hosts/:user_id`
 
 ### Reviews 
 * `POST /api/reviews`
@@ -39,5 +41,8 @@
 * `POST /api/bookings`
 * `DELETE /api/bookings/:id`
 
+### Users 
+* `POST /api/users` - sign up 
+* `GET /api/users/:id`
 
 
