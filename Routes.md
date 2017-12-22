@@ -5,6 +5,6 @@
 | "/"                                |  SessionFormContainer      |
 |"/home"                             |  HomeContainer             |
 |"/destination/:destinationId"       |  DestinationIndexContainer |
-|"/host/:userId"                     |  HostIndexContainer        |
+|"/host/:userId"                     |  HostDetailContainer       |
 |"/profile/:userId"                  |  ProfileContainer          |
 
