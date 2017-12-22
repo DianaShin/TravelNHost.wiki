@@ -30,5 +30,14 @@
 * `GET /api/hosts/:user_id`
 
 
+### Reviews 
+* `POST /api/reviews`
+* `PATCH /api/reviews/:id`
+* `DELETE /api/reviews/:id`
+
+###Hostings
+*`POST /api/bookings`
+*`DELETE /api/bookings/:id`
+
 
 
