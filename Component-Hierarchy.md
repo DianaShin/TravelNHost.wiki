@@ -26,6 +26,13 @@
        * Review Form
        * Review Index
             * Review Index Item
+## ProfileContainer
+  * UserProfile Picture
+  * Upcoming Trips
+  * Upcoming Guests
+  * Pending Requests to Be Hosted
+  * Received Requests to Host
+  * Bio
 
 
 
