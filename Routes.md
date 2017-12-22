@@ -13,4 +13,4 @@
 ## HTML API 
 
 ### Root 
-* GET / - loads React web app 
+* `GET /` - loads React web app 
