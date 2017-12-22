@@ -25,5 +25,10 @@
 * `GET /api/destinations`
 * `GET /api/destinations/:id`
 
+### Hosts 
+* `GET /api/hosts`
+* `GET /api/hosts/:user_id`
+
+
 
 
