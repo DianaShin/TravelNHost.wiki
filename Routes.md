@@ -14,3 +14,14 @@
 
 ### Root 
 * `GET /` - loads React web app 
+
+### Session
+* `POST /api/session`
+* `DELETE /api/session`
+
+### Destinations 
+* `GET /api/destinations`
+* `GET /api/destinations/:id`
+
+
+
