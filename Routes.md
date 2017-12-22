@@ -1,8 +1,8 @@
 # Frontend Routes
 
-| Path                | Component                  | 
-| ------------------- |------------------------    |
+| Path                               | Component                  | 
+| -------------------                |------------------------    |
 | "/"                 |  SessionFormContainer      |
 |"/home"              |  HomeContainer             |
-|"/destination"       |  DestinationIndexContainer |
+|"/destination/:destinationId"       |  DestinationIndexContainer |
 
