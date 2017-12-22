@@ -35,7 +35,7 @@
 * `PATCH /api/reviews/:id`
 * `DELETE /api/reviews/:id`
 
-###Hostings
+### Hostings
 *`POST /api/bookings`
 *`DELETE /api/bookings/:id`
 
