@@ -7,7 +7,7 @@ TravelNHost is a web application inspired by CouchSurfing. It allows signed-in u
 ### 3. Hosting on Heroku
 
 ### 4. Destinations search 
-    **  Users will be able to search for destinations via a dropdown menu on the home landing page and in the navigation bar on other pages.
+*  Users will be able to search for destinations via a dropdown menu on the home landing page and in the navigation bar on other pages.
 
 
 
