@@ -95,15 +95,11 @@
        }
      }
     }
-  errors: [],
+   errors: {
+    login: ["Incorrect username/password combination"],
+    requestHostingForm: ["Request end date cannot be before request start date."],
+    reviewForm: ["Body cannot be blank", "You must give a rating"]
+  },
 }
 ```
 
-
-requestForm: {
-        beginDate: "03-15-2018",
-        endDate: "03-17-2018",
-        numTravelers: 2,
-        hostId: 1,
-        guestId: 7,
-        errors: []
