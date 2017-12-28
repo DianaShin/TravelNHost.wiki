@@ -24,5 +24,11 @@
 | Column Name             | Data Type             | Details                             |
 | -------------------     |--------------------   | --------------------                |
 | id                      | integer               | not null, primary key               |
+| name                    | string                | not null                            |
+| country                 | string                | not null                            | 
+| lat                     | float                 | not null                            |
+| long                    | float                 | not null                            | 
+| host_ids                | array                 | is this necessary?                  |
+
 
  
