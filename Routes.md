@@ -23,7 +23,6 @@
 * `DELETE /api/session`
 
 ### Destinations 
-* `GET /api/destinations`
 * `GET /api/destinations/:id`
 
 ### Hosts 
