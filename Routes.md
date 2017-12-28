@@ -26,11 +26,11 @@
 * `GET /api/destinations/:id` -retrieve single destination
 
 ### Hosts 
-* `GET /api/hosts`
-* `GET /api/hosts/:user_id`
-* `POST /api/hosts/`
-* `PATCH /api/hosts/:user_id`
-* `DELETE /api/hosts/:user_id`
+* `GET /api/destinations/hosts`
+* `GET /api/destinations/hosts/:user_id`
+* `POST /api/destinations/hosts/`
+* `PATCH /api/destinations/hosts/:user_id`
+* `DELETE /api/destinations/hosts/:user_id`
 
 ### Reviews 
 * `POST /api/reviews`
