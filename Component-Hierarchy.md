@@ -17,7 +17,7 @@
    * Home
       * SearchBar
            * Destination Container (i.e., search dropdown)
-       * DestinationIndex
+       * DestinationsIndex
            * DestinationIndexItem
 
 ## DestinationIndexContainer
