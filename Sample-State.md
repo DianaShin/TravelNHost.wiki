@@ -5,11 +5,20 @@
   session: {
      currentUser: {
        id: 1,
-       username: "ayoung0131", 
-       upcomingHostings: hostingsId
+       username: "selma@gmail.com",
+       first_name: "Selma"
+       last_name: "Sosic' 
+       location: "Mostar",
+       country: "Bosnia",
+       isHost: true, 
+       hostRating: 5, 
+       imageUrl: "selma.jpg",
+       gender: "female", 
+       age: 28, 
+       about: "I am graduate student studying arcitecture at Mostar Univversity. I love Bosnian coffee, meeting new people, and practicing my English. "
+       photos: [1, 2, 3, 4, 5, 6, 7, 8, 9]   
      },
    },
-  errors: [],
   entities: {
     destinations: {
       1: {
@@ -19,7 +28,7 @@
         lat: 41.0082, 
         long 28.9784,
         host_ids: [1, 2, 3],
-        image_url: "example.com/abc",
+        hero_image_url: "example.com/abc",
       },
     },
    users: {
@@ -58,6 +67,7 @@
         }
       }
     }
+  errors: [],
 }
 ```
 
