@@ -38,8 +38,8 @@
 * `DELETE /api/reviews/:id`
 
 ### Hostings
-* `POST /api/bookings`
-* `DELETE /api/bookings/:id`
+* `POST /api/hostings`
+* `DELETE /api/hostings/:id`
 
 ### Users 
 * `POST /api/users` - sign up 
