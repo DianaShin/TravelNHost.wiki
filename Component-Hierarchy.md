@@ -35,13 +35,12 @@
             * Review Index Item
        * Review Form
 
-## ProfileContainer
-  * UserProfile Picture
-  * Upcoming Trips
-  * Upcoming Guests
-  * Pending Requests to Be Hosted
-  * Received Requests to Host
-  * Bio
+## User Dashboard Container 
+  * HostProfile
+       * Photo Gallery 
+       * Pending Request Form
+  * My Travel Plans 
+  * My Upcoming Guests
 
 
 
