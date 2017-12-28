@@ -11,12 +11,12 @@
 ## HeaderContainer
   * Header
       * SearchBar
-      * Logout Button
+      * Destination Container (i.e., search dropdown)
 
 ## HomeContainer
    * Home
-       * HomeIndex(i.e., index of destinations)
-           * HomeIndexItem(destination items)
+       * DestinationIndex
+           * DestinationIndexItem
 
 ## DestinationIndexContainer
    * HostIndex
