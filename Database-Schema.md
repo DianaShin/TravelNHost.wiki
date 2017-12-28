@@ -41,27 +41,11 @@
 | endDate                 | date                  | not null                                          | 
 | status                  | string                | not null, inclusive [pending, accepted, declined], default: pending| 
 
-
-
-hostings: {
-    1: {
-      hostId: 1,
-      guestId(userID): 4, 
-      startDate: "03-15-2018",
-      endDate: "03-17-2018"
-      }
-    }
-   reviews: {
-      1: {
-        guestId: 4,
-        guestName: "Eddie",
-        guestImageUrl: "eddie.png",
-        hostId: 1,
-        body: "Nilufer showed me all around the city... "
-         rating: 5,
-         photos: [
-            {
-             id: 5
-             url: "example.com/xyz"
-            }
- 
+## Reviews 
+| Column Name             | Data Type             | Details                                           |
+| -------------------     |--------------------   | --------------------                              |
+| id                      | integer               | not null, primary key                             |
+| hostId                  | integer               | not null, foreign key (references users), indexed |
+| guestId                 | integer               | not null, foreign key (references users), indexed |
+| rating                  | integer               | not null                                          | 
+| body                    | text                  | not null                                          |
