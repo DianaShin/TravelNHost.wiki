@@ -67,9 +67,10 @@
    hostings: {
     1: {
       hostId: 1,
-      guestId(userID): 4, 
+      guestId: 2, 
       startDate: "03-15-2018",
-      endDate: "03-17-2018"
+      endDate: "03-17-2018",
+      status: "accepted" 
       }
     }
    reviews: {
