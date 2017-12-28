@@ -19,11 +19,11 @@
 ## JSON API
 
 ### Session
-* `POST /api/session`
-* `DELETE /api/session`
+* `POST /api/session`  -login user
+* `DELETE /api/session` -logout user 
 
 ### Destinations 
-* `GET /api/destinations/:id`
+* `GET /api/destinations/:id` -retrieve single destination
 
 ### Hosts 
 * `GET /api/hosts`
