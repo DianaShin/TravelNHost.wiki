@@ -92,11 +92,15 @@
         guestImageUrl: "beren.jpg",
         body: "Highly recommended! Selma welcomed me to her home and made me the best cup of Bosnian coffee"
         rating: 5, 
-       }
-     }
+      }
     }
+   ui: {
+       loading: true/false,
+    },
    errors: {
+    signup: ["Password is too short (minimum 6 characters)." "Username already exists."], 
     login: ["Incorrect username/password combination"],
+    
     requestHostingForm: ["Request end date cannot be before request start date."],
     reviewForm: ["Body cannot be blank", "You must give a rating"]
   },
