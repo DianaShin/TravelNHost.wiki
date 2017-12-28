@@ -15,7 +15,8 @@
        imageUrl: "selma.jpg",
        gender: "female", 
        age: 28, 
-       about: "I am graduate student studying arcitecture at Mostar Univversity. I love Bosnian coffee, meeting new people, and practicing my English. "
+       about: "I am graduate student studying arcitecture at Mostar Univversity. I love Bosnian coffee, meeting new people, and practicing my English. ",
+       reviews: [1, 2, 3]
        photos: [1, 2, 3, 4, 5, 6, 7, 8, 9]   
      },
    },
@@ -23,8 +24,8 @@
     destinations: {
       1: {
         id: 1,
-        name: Istanbul,
-        country: Turkey,
+        name: "Istanbul",
+        country: "Turkey",
         lat: 41.0082, 
         long 28.9784,
         host_ids: [1, 2, 3],
@@ -33,13 +34,34 @@
     },
    users: {
     1: {
-      id: 1,
-      name: "Nilufer",
-      imageUrl: "nilufer.jpeg",
-      bio: "Hi, I'm Nilufer. I love meeting new people and showing them around Istanbul.",
-      bioId: 1,
-      isHost: true,
-      hostRating: 4  
+       id: 2,
+       first_name: "Mustafa"
+       last_name: "Sehzade' 
+       location: "Istanbul",
+       country: "Turkey",
+       isHost: true, 
+       hostRating: 5, 
+       imageUrl: "mustafa.jpg",
+       gender: "male", 
+       age: 38, 
+       about: "Are you a fan of 'A Magnificent Century?' Let me tell you all about it. "
+       photos: []   
+       reviews: [4, 5]
+     },
+    2: {
+       id: 3,
+       first_name: "Beren"
+       last_name: "Saat' 
+       location: "Istanbul",
+       country: "Turkey",
+       isHost: true, 
+       hostRating: 4, 
+       imageUrl: "beren.jpg",
+       gender: "male", 
+       age: 38, 
+       about: "I'm a country girl now living the life in Istanbul. I'll show you around this beautiful city. "
+       photos: [], 
+       reviews: [6, 7]   
      },
     },
    hostings: {
