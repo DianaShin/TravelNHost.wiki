@@ -15,6 +15,8 @@
 
 ## HomeContainer
    * Home
+      * SearchBar
+           * Destination Container (i.e., search dropdown)
        * DestinationIndex
            * DestinationIndexItem
 
