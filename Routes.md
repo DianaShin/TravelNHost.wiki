@@ -10,9 +10,10 @@
 
 #API Endpoints
 
+### Root 
+
 ## HTML API 
 
-### Root 
 * `GET /` - loads React web app 
 
 ## JSON API
