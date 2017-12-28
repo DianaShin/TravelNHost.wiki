@@ -66,6 +66,7 @@
     },
    hostings: {
     1: {
+      id: 1
       hostId: 1,
       guestId: 2, 
       startDate: "03-15-2018",
@@ -73,21 +74,25 @@
       status: "accepted" 
       }
     }
-   reviews: {
-      1: {
-        guestId: 4,
-        guestName: "Eddie",
-        guestImageUrl: "eddie.png",
-        hostId: 1,
-        body: "Nilufer showed me all around the city... "
-         rating: 5,
-         photos: [
-            {
-             id: 5
-             url: "example.com/xyz"
-            }
-          ]
-        }
+  reviews: {
+   1: {
+        id: 1
+        hostId: 1
+        guestId: 2,
+        guestName: "Mustafa",
+        guestImageUrl: "mustafa.jpg",
+        body: "Amazing host! I had the best time in Mostar!"
+        rating: 5, 
+       }
+   2: {
+        id: 1
+        hostId: 1
+        guestId: 3,
+        guestName: "Beren",
+        guestImageUrl: "beren.jpg",
+        body: "Highly recommended! Selma welcomed me to her home and made me the best cup of Bosnian coffee"
+        rating: 5, 
+       }
       }
     }
   errors: [],
