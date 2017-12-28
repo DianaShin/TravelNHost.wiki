@@ -100,7 +100,7 @@
    errors: {
     signup: ["Password is too short (minimum 6 characters)." "Username already exists."], 
     login: ["Incorrect username/password combination"],
-    
+    profileCompletionForm: ["Required fields cannot be blank."]
     requestHostingForm: ["Request end date cannot be before request start date."],
     reviewForm: ["Body cannot be blank", "You must give a rating"]
   },
