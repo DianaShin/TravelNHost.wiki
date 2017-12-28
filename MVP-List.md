@@ -9,6 +9,9 @@ TravelNHost is a web application inspired by CouchSurfing. It allows signed-in u
 ### 4. Destinations search 
 *  Users will be able to search for destinations via a dropdown menu on the home landing page and in the navigation bar on other pages.
 
+### 5. Google Maps Integration for Destinations
+* Hosts at each destination will have pins dropped at locations on Google maps. 
+
 
 
 * Destinations(Cities)
