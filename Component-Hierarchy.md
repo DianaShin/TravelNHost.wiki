@@ -11,7 +11,7 @@
 ## HeaderContainer
   * Header
       * SearchBar
-      * Destination Container (i.e., search dropdown)
+           * Destination Container (i.e., search dropdown)
 
 ## HomeContainer
    * Home
