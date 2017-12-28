@@ -21,7 +21,7 @@
            * DestinationIndexItem
 
 ## DestinationIndexContainer
-   * HostIndex
+   * HostsIndex
        * HostIndexItem
    * Map 
 
