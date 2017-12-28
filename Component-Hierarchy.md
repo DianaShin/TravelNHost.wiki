@@ -23,6 +23,7 @@
 ## DestinationIndexContainer
    * HostsIndex
        * HostIndexItem
+       * Ratings Filter
    * Map 
 
 ## HostDetailContainer
