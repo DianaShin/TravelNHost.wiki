@@ -22,9 +22,8 @@
 
 ## DestinationIndexContainer
    * HostIndex
-   * HostIndexItem
+       * HostIndexItem
    * Map 
-   * Photo Gallery
 
 ## HostDetailContainer
   * HostProfile
