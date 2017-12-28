@@ -5,7 +5,7 @@
 | "/"                                |  SessionFormContainer      |
 |"/home"                             |  HomeContainer             |
 |"/destination/:destinationId"       |  DestinationIndexContainer |
-|"/host/:userId"                     |  HostDetailContainer       |
+|"/hosts/:userId"                     |  HostDetailContainer       |
 |"/profile/:userId"                  |  UserDashboardContainer    |
 
 #API Endpoints
