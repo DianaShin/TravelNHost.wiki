@@ -17,7 +17,9 @@
        age: 28, 
        about: "I am graduate student studying arcitecture at Mostar Univversity. I love Bosnian coffee, meeting new people, and practicing my English. ",
        reviews: [1, 2, 3]
-       photos: [1, 2, 3, 4, 5, 6, 7, 8, 9]   
+       photos: [1, 2, 3, 4, 5, 6, 7, 8, 9],
+       myTravelPlans(hostings_ids): [2, 3],
+       myGuests(hostings_ids): [4, 5]   
      },
    },
   entities: {
