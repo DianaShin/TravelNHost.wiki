@@ -28,11 +28,13 @@
 
 ## HostDetailContainer
   * HostProfile
-  * Make Request Form 
+       * Photo Gallery 
+  * Make Request Form
   * Review Container
-       * Review Form
        * Review Index
             * Review Index Item
+       * Review Form
+
 ## ProfileContainer
   * UserProfile Picture
   * Upcoming Trips
