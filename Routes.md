@@ -6,7 +6,7 @@
 |"/home"                             |  HomeContainer             |
 |"/destination/:destinationId"       |  DestinationIndexContainer |
 |"/host/:userId"                     |  HostDetailContainer       |
-|"/profile/:userId"                  |  UserDashBoardContainer    |
+|"/profile/:userId"                  |  UserDashboardContainer    |
 
 #API Endpoints
 
