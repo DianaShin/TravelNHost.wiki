@@ -20,4 +20,9 @@
 
 *photos refer to the photos that a user can upload to include in his/her profile. The imageUrl is for the user's profile picture. 
 
+## Destinations
+| Column Name             | Data Type             | Details                             |
+| -------------------     |--------------------   | --------------------                |
+| id                      | integer               | not null, primary key               |
+
  
