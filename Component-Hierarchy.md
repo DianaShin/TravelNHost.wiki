@@ -1,5 +1,10 @@
 # Component Hierarchy
 
+## General 
+  * App 
+      * HeaderContainer
+      * MainPage
+
 ## SessionFormContainer
   * SessionForm
 
