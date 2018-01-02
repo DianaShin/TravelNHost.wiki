@@ -13,7 +13,7 @@ The mockups are a better representation than the initial wireframes of what the 
 ![User Dashboard Mockup](https://github.com/ayoung0131/TravelNHost/blob/ayoung0131-mockups/TRAVELNHostDashboard-01.jpg)
 
 # Home Container
-![Home Container](https://github.com/ayoung0131/TravelNHost/blob/master/app/assets/images/Slide1.jpg)
+![Home Container](https://github.com/ayoung0131/TravelNHost/blob/ayoung0131-mockups/Slide1.jpg)
 
 # Destination Index Container
 ![Destination Index Container](https://github.com/ayoung0131/TravelNHost/blob/master/app/assets/images/Slide2.jpg)
