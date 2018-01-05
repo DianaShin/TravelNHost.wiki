@@ -7,7 +7,7 @@
 | username                | string                | not null, indexed, unique           |
 | pasword_digest          | string                | not null                            |
 | session_token           | string                | not null, indexed, unique           |
-| destination_id          | string                | not null                            |
+| destination_id          | integer               | optional, true                      |
 | first_name              | string                | not null                            |
 | last_name               | string                | not null                            |
 | isHost                  | boolean               | default: true                       |
