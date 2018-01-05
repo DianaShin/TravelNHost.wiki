@@ -7,9 +7,9 @@
 | username                | string                | not null, indexed, unique           |
 | pasword_digest          | string                | not null                            |
 | session_token           | string                | not null, indexed, unique           |
+| destination_id          | string                | not null                            |
 | first_name              | string                | not null                            |
 | last_name               | string                | not null                            |
-| location                | string                | not null                            |
 | isHost                  | boolean               | default: true                       |
 | hostRating              | integer               |                                     |
 | imageUrl                | string                |                                     |
