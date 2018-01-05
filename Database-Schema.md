@@ -29,7 +29,7 @@
 | lat                     | float                 | not null                            |
 | long                    | float                 | not null                            |
 | hero_image_url          | string                | not null                            | 
-| host_ids                | array                 | should the data type be object/hash instead?         |
+| host_ids                | array                 |                                     |
 
 ## Hostings 
 | Column Name             | Data Type             | Details                                           |
