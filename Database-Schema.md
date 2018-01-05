@@ -12,7 +12,7 @@
 | last_name               | string                | not null                            |
 | isHost                  | boolean               | default: true                       |
 | hostRating              | integer               |                                     |
-| imageUrl                | string                |                                     |
+| paperClipAttachment                | string                |                                     |
 | gender                  | string                | not null, inclusive [male, female]  |
 | age                     | integer               | not null                            |
 | about                   | text                  | not null                            |
