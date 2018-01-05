@@ -16,7 +16,6 @@
 | gender                  | string                | not null, inclusive [male, female]  |
 | age                     | integer               | not null                            |
 | about                   | text                  | not null                            |
-| photos                  |                       | will probably end up taking this out|
 
 *photos refer to the photos that a user can upload to include in his/her profile. The imageUrl is for the user's profile picture. 
 
