@@ -2,8 +2,9 @@
 
 | Path                               | Component                  | 
 | -------------------                |------------------------    |
-| "/"                                |  SessionFormContainer      |
-|"/home"                             |  HomeContainer             |
+| "/"                                |  HomeContainer             |
+|"/login"                            |  SessionFormContainer      |
+|"/signup"                           |  SessionFormContainer      |
 |"/destination/:destinationId"       |  DestinationIndexContainer |
 |"/destination/hosts/:userId"        |  HostDetailContainer       |
 |"/profile/:userId"                  |  UserDashboardContainer    |
