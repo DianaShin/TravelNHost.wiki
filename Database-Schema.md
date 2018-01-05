@@ -11,8 +11,8 @@
 | first_name              | string                | not null                            |
 | last_name               | string                | not null                            |
 | isHost                  | boolean               | default: true                       |
-| hostRating              | integer               |                                     |
-| paperClipAttachment                | string                |                                     |
+| hostRating              | integer               | optional, true                      |
+| paperClipAttachment     | string                |                                     |
 | gender                  | string                | not null, inclusive [male, female]  |
 | age                     | integer               | not null                            |
 | about                   | text                  | not null                            |
