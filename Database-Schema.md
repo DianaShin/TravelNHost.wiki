@@ -10,7 +10,7 @@
 | first_name              | string                | not null                            |
 | last_name               | string                | not null                            |
 | location                | string                | not null                            |
-| isHost                  | boolean               | default: false                      |
+| isHost                  | boolean               | default: true                       |
 | hostRating              | integer               |                                     |
 | imageUrl                | string                |                                     |
 | gender                  | string                | not null, inclusive [male, female]  |
