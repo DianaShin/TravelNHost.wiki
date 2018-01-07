@@ -9,6 +9,8 @@
 | session_token           | string                | not null, indexed, unique           |
 | destination_id          | integer               | optional, true                      |
 | first_name              | string                | not null                            |
+| lat                     | float                 | not null                            |
+| long                    | float                 | not null                            |
 | last_name               | string                | not null                            |
 | isHost                  | boolean               | default: true                       |
 | hostRating              | integer               | optional, true                      |
