@@ -71,6 +71,7 @@
       id: 1
       hostId: 1,
       guestId: 2, 
+      destinationId: 1,
       startDate: "03-15-2018",
       endDate: "03-17-2018",
       status: "accepted" 
