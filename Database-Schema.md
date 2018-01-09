@@ -40,7 +40,7 @@
 | id                      | integer               | not null, primary key                             |
 | hostId                  | integer               | not null, foreign key (references users), indexed |
 | guestId                 | integer               | not null, foreign key (references users), indexed |
-| hostId                  | integer               | not null, foreign key (references users), indexed |
+| destinationId           | integer               | not null, foreign key (references users), indexed |
 | startDate               | date                  | not null                                          | 
 | endDate                 | date                  | not null                                          | 
 | status                  | string                | not null, inclusive [pending, accepted, declined], default: pending| 
