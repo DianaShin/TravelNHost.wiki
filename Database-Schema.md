@@ -13,6 +13,8 @@
 | long                    | float                 | not null                            |
 | last_name               | string                | not null                            |
 | isHost                  | boolean               | default: true                       |
+| my_travel_plans(hostings_id | array             | optional, true                      |
+| my_guests(hostings_id)      | array             | optional, true                      |
 | hostRating              | integer               | optional, true                      |
 | paperClipAttachment     | string                |                                     |
 | gender                  | string                | not null, inclusive [male, female]  |
